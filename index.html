@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Callisto — The AI Revenue System for CFD & Forex Brokers</title>
+  <meta name="description" content="Callisto is the unified AI revenue system built for Forex and CFD brokers. Stop losing revenue to legacy CRMs. Start growing with intelligence." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/design-system.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+
+<!-- ── Persistent star canvas ── -->
+<canvas id="star-canvas" aria-hidden="true"></canvas>
+
+<!-- ════════════════════════════════════════════ NAV ═══ -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <a href="#hero" class="nav-logo">Callisto<span>.</span></a>
+
+  <ul class="nav-links">
+    <li><a href="#outcomes">Outcomes</a></li>
+    <li><a href="#features">Platform</a></li>
+    <li><a href="#agents">AI Agents</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+  </ul>
+
+  <div class="nav-cta">
+    <a href="#final-cta" class="btn-ghost" style="padding: 0.55rem 1.25rem; font-size: 0.82rem;">Sign in</a>
+    <a href="#final-cta" class="btn-primary" style="padding: 0.55rem 1.25rem; font-size: 0.82rem;">Request Demo →</a>
+  </div>
+
+  <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile nav overlay -->
+<div id="nav-mobile" class="nav-mobile" aria-hidden="true">
+  <a href="#outcomes">Outcomes</a>
+  <a href="#features">Platform</a>
+  <a href="#agents">AI Agents</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#final-cta" class="btn-primary" style="margin-top:1rem;">Request Demo →</a>
+</div>
+
+<!-- ════════════════════════════════════════════ 1. HERO ═══ -->
+<section id="hero">
+  <div class="hero-glow-top" aria-hidden="true"></div>
+  <div class="hero-glow-bottom" aria-hidden="true"></div>
+
+  <div class="container" style="width:100%;">
+    <div class="reveal">
+      <div class="hero-pill">
+        <div class="hero-pill-dot" aria-hidden="true"></div>
+        Now in Early Access — CFD & Forex Brokers Only
+      </div>
+    </div>
+
+    <div class="hero-headline reveal delay-1">
+      <h1 class="display-xl">
+        The Revenue System<br>
+        <span class="gradient-text">Brokers Actually Scale With</span>
+      </h1>
+    </div>
+
+    <p class="hero-sub reveal delay-2">
+      Callisto replaces your CRM and fragmented tools with a unified AI revenue layer — built to drive deposits, maximise LTV, and recover lapsed traders before they're gone.
+    </p>
+
+    <div class="hero-ctas reveal delay-3">
+      <a href="#final-cta" class="btn-primary" style="font-size: 1rem; padding: 1rem 2.25rem;">
+        Request a Demo →
+      </a>
+      <a href="#problem" class="btn-ghost" style="font-size: 1rem; padding: 1rem 2rem;">
+        See How It Works
+      </a>
+    </div>
+
+    <div class="hero-stats reveal delay-4">
+      <div class="hero-stat">
+        <span data-countup="340" data-suffix="%">0%</span>
+        <p>Higher trader LTV</p>
+      </div>
+      <div class="hero-stat">
+        <span data-countup="2.7" data-suffix="×">0×</span>
+        <p>Deposit conversion rate</p>
+      </div>
+      <div class="hero-stat">
+        <span data-countup="68" data-suffix="%" data-prefix="−">0%</span>
+        <p>Reduction in churn</p>
+      </div>
+      <div class="hero-stat">
+        <span data-countup="14" data-suffix=" days">0 days</span>
+        <p>Avg. onboarding time</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ 2. PROBLEM ═══ -->
+<section id="problem">
+  <div class="container" style="width:100%;">
+    <div class="section-header reveal">
+      <div class="eyebrow">The Problem</div>
+      <h2 class="display-lg">Your CRM Was Built to<br><span class="gradient-text">Record. Not Grow.</span></h2>
+      <p>Legacy CRMs log what happened. Callisto acts on what should happen next — automatically, intelligently, at scale.</p>
+    </div>
+
+    <div class="compare-grid">
+      <div class="compare-card legacy glass-card reveal reveal-left">
+        <h3>🔴 Traditional CRM Stack</h3>
+        <div class="compare-item"><span class="compare-icon">❌</span> Manual data entry — retention team guesses who to call</div>
+        <div class="compare-item"><span class="compare-icon">❌</span> Siloed email, trading, payments, compliance data</div>
+        <div class="compare-item"><span class="compare-icon">❌</span> No LTV modelling — every trader treated the same</div>
+        <div class="compare-item"><span class="compare-icon">❌</span> Lapsed traders fall through — no automated recovery</div>
+        <div class="compare-item"><span class="compare-icon">❌</span> Compliance reporting built on manual exports</div>
+        <div class="compare-item"><span class="compare-icon">❌</span> 6–12 month onboarding, heavy IT dependency</div>
+      </div>
+
+      <div class="compare-vs" aria-hidden="true">VS</div>
+
+      <div class="compare-card callisto glass-card reveal reveal-right delay-2">
+        <h3>🟣 Callisto Revenue System</h3>
+        <div class="compare-item"><span class="compare-icon">✅</span> AI surfaces the right traders to engage — before you need to ask</div>
+        <div class="compare-item"><span class="compare-icon">✅</span> Unified data layer: trading, CRM, payments, comms in one</div>
+        <div class="compare-item"><span class="compare-icon">✅</span> Predictive LTV scoring — personalise every interaction</div>
+        <div class="compare-item"><span class="compare-icon">✅</span> Autonomous re-engagement campaigns trigger in real time</div>
+        <div class="compare-item"><span class="compare-icon">✅</span> Audit-ready compliance reporting, always current</div>
+        <div class="compare-item"><span class="compare-icon">✅</span> Live in 14 days. No IT project. No migrations.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ 3. OUTCOMES ═══ -->
+<section id="outcomes">
+  <div class="container" style="width:100%;">
+    <div class="section-header reveal">
+      <div class="eyebrow">Outcomes</div>
+      <h2 class="display-lg">8 Growth Levers,<br><span class="gradient-text">One Platform</span></h2>
+      <p>Every module in Callisto maps directly to a broker revenue outcome — no vanity metrics, no fluff.</p>
+    </div>
+
+    <div class="outcomes-grid">
+      <!-- Row 1 -->
+      <div class="outcome-card glass-card reveal delay-1">
+        <div class="outcome-icon" style="background: rgba(124,58,237,0.15); color: #A855F7;">🚀</div>
+        <h4>First Deposit Conversion</h4>
+        <p>AI-driven onboarding journeys that convert more registrants into funded accounts in the critical first 72 hours.</p>
+      </div>
+      <div class="outcome-card glass-card reveal delay-2">
+        <div class="outcome-icon" style="background: rgba(59,130,246,0.15); color: #60A5FA;">📈</div>
+        <h4>Deposit Volume Growth</h4>
+        <p>Predictive deposit nudges sent at the right moment — when intent is highest and the trader is most likely to top up.</p>
+      </div>
+      <div class="outcome-card glass-card reveal delay-3">
+        <div class="outcome-icon" style="background: rgba(16,185,129,0.15); color: #34D399;">♻️</div>
+        <h4>Trader Reactivation</h4>
+        <p>Automated reactivation sequences identify and win back lapsed VIP traders before the window permanently closes.</p>
+      </div>
+      <div class="outcome-card glass-card reveal delay-4">
+        <div class="outcome-icon" style="background: rgba(245,158,11,0.15); color: #FCD34D;">⏱️</div>
+        <h4>Retention & LTV</h4>
+        <p>Churn prediction models fire 30 days ahead of loss. AI builds a retention playbook unique to each trader's profile.</p>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="outcome-card glass-card reveal delay-1">
+        <div class="outcome-icon" style="background: rgba(236,72,153,0.15); color: #F9A8D4;">🤝</div>
+        <h4>IB & Affiliate Revenue</h4>
+        <p>Full IB portal with transparent reporting, automated commissions, and tools to help your IBs recruit more traders.</p>
+      </div>
+      <div class="outcome-card glass-card reveal delay-2">
+        <div class="outcome-icon" style="background: rgba(139,92,246,0.15); color: #C4B5FD;">🛡️</div>
+        <h4>Compliance Automation</h4>
+        <p>Client lifecycle documentation, KYC status tracking, and audit-ready reports — always current, never a fire drill.</p>
+      </div>
+      <div class="outcome-card glass-card reveal delay-3">
+        <div class="outcome-icon" style="background: rgba(239,68,68,0.15); color: #FCA5A5;">💬</div>
+        <h4>Multi-Channel Engagement</h4>
+        <p>WhatsApp, email, push, SMS — unified inbox and send engine. Meet traders in the channel they actually respond to.</p>
+      </div>
+      <div class="outcome-card glass-card reveal delay-4">
+        <div class="outcome-icon" style="background: rgba(6,182,212,0.15); color: #67E8F9;">🔬</div>
+        <h4>Revenue Intelligence</h4>
+        <p>Ask Callisto anything about your revenue — in plain English. Get answers, not dashboards you need to interpret yourself.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ 4. FEATURES ═══ -->
+<section id="features">
+  <div class="container" style="width:100%;">
+    <div class="section-header reveal">
+      <div class="eyebrow">The Platform</div>
+      <h2 class="display-lg">Six Modules.<br><span class="gradient-text">One Unified System.</span></h2>
+      <p>Callisto isn't a collection of tools. It's an integrated operating system — every module feeds data into every other.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card glass-card f1 reveal delay-1">
+        <div class="feature-num">01 / ORBIT</div>
+        <h3>Command Centre</h3>
+        <p>Your live broker revenue dashboard. Real-time metrics across every segment, product, and team. Zero setup — it reads your data from day one.</p>
+      </div>
+      <div class="feature-card glass-card f2 reveal delay-2">
+        <div class="feature-num">02 / PULSE</div>
+        <h3>Trader Intelligence Layer</h3>
+        <p>A living profile for every trader — trading behaviour, deposit history, engagement, LTV score, churn risk — all in one view, always updating.</p>
+      </div>
+      <div class="feature-card glass-card f3 reveal delay-3">
+        <div class="feature-num">03 / SIGNAL</div>
+        <h3>Multi-Channel Campaigns</h3>
+        <p>Build, automate, and A/B test communications across email, WhatsApp, and push. Templates powered by AI. Results measured in revenue, not opens.</p>
+      </div>
+      <div class="feature-card glass-card f4 reveal delay-4">
+        <div class="feature-num">04 / GRAVITY</div>
+        <h3>IB & Partner Network</h3>
+        <p>Full-featured IB portal. Automated commission payouts. Multi-tier referral tracking. Give your IBs the tools that make them recruit harder for you.</p>
+      </div>
+      <div class="feature-card glass-card f5 reveal delay-5">
+        <div class="feature-num">05 / SHIELD</div>
+        <h3>Compliance Engine</h3>
+        <p>KYC/AML workflow automation. Lifecycle documentation that writes itself. Regulatory reporting ready for FCA, ASIC, CySEC, and more.</p>
+      </div>
+      <div class="feature-card glass-card f6 reveal delay-6">
+        <div class="feature-num">06 / ORACLE</div>
+        <h3>AI Revenue Intelligence</h3>
+        <p>Ask any question about your revenue in plain English. Callisto synthesises data across all modules and answers in seconds — with actions, not just charts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ 5. AI INSIGHTS ═══ -->
+<section id="insights">
+  <div class="container" style="width:100%;">
+    <div class="insights-layout">
+      <!-- Terminal -->
+      <div class="reveal reveal-left" id="ai-typewriter">
+        <div class="insight-terminal">
+          <div class="terminal-bar" aria-hidden="true">
+            <div class="terminal-dot"></div>
+            <div class="terminal-dot"></div>
+            <div class="terminal-dot"></div>
+            <span style="font-size:0.72rem; color:var(--text-muted); margin-left:0.5rem;">callisto · oracle engine</span>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-prompt">
+              <div class="terminal-prompt-icon" aria-hidden="true">🧠</div>
+              <div class="terminal-question" aria-live="polite">
+                &nbsp;<span class="typewriter-cursor" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="ai-response" aria-label="AI response">
+              <div class="ai-response-card">
+                <div class="response-metric">87</div>
+                <div class="response-text">
+                  <strong style="color:#fff;">VIP segment ($5K+ funded)</strong><br>
+                  Shows highest 90-day LTV erosion. 34% drop concentrated in weeks 6–9 post-onboarding.
+                </div>
+              </div>
+              <div class="ai-response-card" style="background: rgba(59,130,246,0.08); border-color: rgba(59,130,246,0.2);">
+                <div class="response-metric" style="background: linear-gradient(135deg, #60A5FA, #3B82F6); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">3</div>
+                <div class="response-text">
+                  <strong style="color:#fff;">Recovery playbooks recommended</strong><br>
+                  Signal campaign + Oracle Q2 bonus reactivation + Velocity account review call sequence.
+                </div>
+              </div>
+              <div class="ai-response-card" style="background: rgba(16,185,129,0.08); border-color: rgba(16,185,129,0.2);">
+                <div class="response-metric" style="background: linear-gradient(135deg, #34D399, #10B981); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">+41%</div>
+                <div class="response-text">
+                  <strong style="color:#fff;">Projected recovery rate</strong><br>
+                  Based on your historical segment data and similar broker benchmarks.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copy -->
+      <div class="reveal reveal-right delay-2">
+        <div class="eyebrow">AI Intelligence</div>
+        <h2 class="display-md" style="margin-bottom: 1.25rem;">
+          Ask Your Revenue<br>
+          <span class="gradient-text">Any Question</span>
+        </h2>
+        <p style="color:var(--text-secondary); margin-bottom: 1.75rem; line-height: 1.75;">
+          The Callisto Oracle engine reads across your entire data stack — trading activity, deposits, engagement, support — and answers in plain English.
+        </p>
+        <p style="color:var(--text-secondary); margin-bottom: 2rem; line-height: 1.75;">
+          Not a dashboard you interpret. Not an analyst you wait for. An intelligence layer that surfaces what matters, right now.
+        </p>
+        <ul style="list-style:none; display:flex; flex-direction:column; gap:0.65rem;">
+          <li style="display:flex;align-items:center;gap:0.65rem;font-size:0.85rem;color:var(--text-secondary);">
+            <span style="color:var(--green);">✓</span> Revenue drop root-cause analysis
+          </li>
+          <li style="display:flex;align-items:center;gap:0.65rem;font-size:0.85rem;color:var(--text-secondary);">
+            <span style="color:var(--green);">✓</span> Segment-level LTV forecasting
+          </li>
+          <li style="display:flex;align-items:center;gap:0.65rem;font-size:0.85rem;color:var(--text-secondary);">
+            <span style="color:var(--green);">✓</span> Churn early warning with recommended actions
+          </li>
+          <li style="display:flex;align-items:center;gap:0.65rem;font-size:0.85rem;color:var(--text-secondary);">
+            <span style="color:var(--green);">✓</span> IB performance benchmarking
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ 6. AGENTS ═══ -->
+<section id="agents">
+  <div class="container" style="width:100%;">
+    <div class="section-header reveal">
+      <div class="eyebrow">AI Agents</div>
+      <h2 class="display-lg">Meet Your<br><span class="gradient-text">Revenue Team</span></h2>
+      <p>Four specialised AI agents work around the clock, each focused on a specific growth outcome. Separately powerful. Together, unstoppable.</p>
+    </div>
+
+    <div class="agents-grid">
+      <div class="agent-card glass-card velocity reveal delay-1">
+        <div class="agent-orb" style="transition: transform 0.4s var(--ease-bounce);" aria-hidden="true"></div>
+        <div class="agent-role">Acquisition & Conversion</div>
+        <h3>Velocity</h3>
+        <p>Tracks every registration through the funnel. Identifies where leads fall off and fires personalised nudges to drive first-deposit conversion.</p>
+        <div class="tag tag-violet" style="margin-top:1rem;">Activation Specialist</div>
+      </div>
+      <div class="agent-card glass-card signal reveal delay-2">
+        <div class="agent-orb" style="transition: transform 0.4s var(--ease-bounce);" aria-hidden="true"></div>
+        <div class="agent-role">Engagement & Comms</div>
+        <h3>Signal</h3>
+        <p>Runs multi-channel campaigns across email, WhatsApp, and push. A/B tests messaging, optimises send times, and measures revenue — not vanity metrics.</p>
+        <div class="tag tag-blue" style="margin-top:1rem;">Communications Engine</div>
+      </div>
+      <div class="agent-card glass-card oracle reveal delay-3">
+        <div class="agent-orb" style="transition: transform 0.4s var(--ease-bounce);" aria-hidden="true"></div>
+        <div class="agent-role">Intelligence & Analytics</div>
+        <h3>Oracle</h3>
+        <p>The AI brain that answers revenue questions in plain English. Synthesises trading, payment, and engagement data into actionable insight — instantly.</p>
+        <div class="tag tag-gold" style="margin-top:1rem;">Intelligence Core</div>
+      </div>
+      <div class="agent-card glass-card horizon reveal delay-4">
+        <div class="agent-orb" style="transition: transform 0.4s var(--ease-bounce);" aria-hidden="true"></div>
+        <div class="agent-role">Retention & Growth</div>
+        <h3>Horizon</h3>
+        <p>Monitors LTV trajectories, spots churn signals 30+ days early, and runs autonomous reactivation sequences to recover traders before they're lost.</p>
+        <div class="tag" style="background:rgba(236,72,153,0.12);border-color:rgba(236,72,153,0.3);color:#F9A8D4;margin-top:1rem;">Retention Guard</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ 7. MARKET ═══ -->
+<section id="market">
+  <div class="container" style="width:100%;">
+    <div class="section-header reveal">
+      <div class="eyebrow">Market Position</div>
+      <h2 class="display-lg">Infrastructure for the<br><span class="gradient-text">Next Market Leaders</span></h2>
+      <p>The forex & CFD industry is mid-transition from legacy stacks to AI-native infrastructure. Early adopters gain an insurmountable compounding advantage.</p>
+    </div>
+
+    <div class="adoption-curve reveal delay-2">
+      <div class="adoption-segment">
+        <div class="adoption-pct">2.5%</div>
+        <div class="adoption-label">Innovators</div>
+      </div>
+      <div class="adoption-segment">
+        <div class="adoption-pct">13.5%</div>
+        <div class="adoption-label">Early Adopters</div>
+      </div>
+      <div class="adoption-segment active">
+        <div class="adoption-pct">◉ Now</div>
+        <div class="adoption-label">Early Majority</div>
+      </div>
+      <div class="adoption-segment">
+        <div class="adoption-pct">34%</div>
+        <div class="adoption-label">Late Majority</div>
+      </div>
+      <div class="adoption-segment">
+        <div class="adoption-pct">16%</div>
+        <div class="adoption-label">Laggards</div>
+      </div>
+    </div>
+
+    <p class="reveal delay-3" style="text-align:center; color:var(--text-muted); font-size:0.82rem; margin-top:1.5rem;">
+      The Early Majority window is open now. Brokers who deploy AI revenue infrastructure in 2025 will be structurally out ahead by 2027.
+    </p>
+  </div>
+</section>
+
+<!-- ════════════════════════ 8. CHECKLIST ═══ -->
+<section id="checklist">
+  <div class="container" style="width:100%;">
+    <div class="section-header reveal">
+      <div class="eyebrow">Full Capability Set</div>
+      <h2 class="display-lg">Everything You Need.<br><span class="gradient-text">Nothing You Don't.</span></h2>
+    </div>
+
+    <div class="checklist-grid">
+      <div class="check-item reveal delay-1"><div class="check-tick">✓</div>Unified trader data layer</div>
+      <div class="check-item reveal delay-2"><div class="check-tick">✓</div>LTV & churn prediction models</div>
+      <div class="check-item reveal delay-3"><div class="check-tick">✓</div>First deposit conversion engine</div>
+      <div class="check-item reveal delay-4"><div class="check-tick">✓</div>WhatsApp & multi-channel comms</div>
+      <div class="check-item reveal delay-1"><div class="check-tick">✓</div>Automated reactivation sequences</div>
+      <div class="check-item reveal delay-2"><div class="check-tick">✓</div>IB & affiliate portal</div>
+      <div class="check-item reveal delay-3"><div class="check-tick">✓</div>Commission automation</div>
+      <div class="check-item reveal delay-4"><div class="check-tick">✓</div>KYC/AML workflow automation</div>
+      <div class="check-item reveal delay-1"><div class="check-tick">✓</div>FCA / ASIC / CySEC reporting</div>
+      <div class="check-item reveal delay-2"><div class="check-tick">✓</div>Oracle AI revenue Q&A</div>
+      <div class="check-item reveal delay-3"><div class="check-tick">✓</div>Segment scoring & tagging</div>
+      <div class="check-item reveal delay-4"><div class="check-tick">✓</div>A/B testing on all campaigns</div>
+      <div class="check-item reveal delay-1"><div class="check-tick">✓</div>API connectors (MT4/MT5, cTrader, more)</div>
+      <div class="check-item reveal delay-2"><div class="check-tick">✓</div>Real-time alerts & team notifications</div>
+      <div class="check-item reveal delay-3"><div class="check-tick">✓</div>Role-based access controls</div>
+      <div class="check-item reveal delay-4"><div class="check-tick">✓</div>14-day deployment. No IT team needed.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ 9. PRICING ═══ -->
+<section id="pricing">
+  <div class="container" style="width:100%;">
+    <div class="section-header reveal">
+      <div class="eyebrow">Pricing</div>
+      <h2 class="display-lg">Transparent Pricing.<br><span class="gradient-text">Revenue-Aligned.</span></h2>
+      <p>No per-seat nickel-and-diming. Callisto is priced to grow with your revenue — the more you make, the more sense this makes.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <!-- Growth -->
+      <div class="pricing-card glass-card reveal delay-1">
+        <div class="pricing-tier">Growth</div>
+        <div class="pricing-price">$1,990<span>/mo</span></div>
+        <div class="pricing-desc">For brokers < $2M monthly trading volume ready to systemise their revenue stack.</div>
+        <ul class="pricing-features">
+          <li>All 4 AI agents</li>
+          <li>Up to 10,000 active traders</li>
+          <li>Email + WhatsApp channels</li>
+          <li>Oracle AI Q&A (100 queries/mo)</li>
+          <li>IB portal (up to 50 partners)</li>
+          <li>Standard compliance reports</li>
+          <li>14-day onboarding</li>
+        </ul>
+        <a href="#final-cta" class="btn-ghost" style="width:100%; justify-content:center;">Get Started</a>
+      </div>
+
+      <!-- Scale (featured) -->
+      <div class="pricing-card glass-card featured reveal delay-2" style="position:relative;">
+        <div class="pricing-badge">Most Popular</div>
+        <div class="pricing-tier">Scale</div>
+        <div class="pricing-price">$4,490<span>/mo</span></div>
+        <div class="pricing-desc">For growing brokers ready to compound retention and IB revenue simultaneously.</div>
+        <ul class="pricing-features">
+          <li>Everything in Growth</li>
+          <li>Up to 50,000 active traders</li>
+          <li>All channels incl. SMS & push</li>
+          <li>Oracle AI Q&A (unlimited)</li>
+          <li>IB portal (unlimited partners)</li>
+          <li>Advanced compliance module</li>
+          <li>Dedicated success manager</li>
+        </ul>
+        <a href="#final-cta" class="btn-primary" style="width:100%; justify-content:center;">Request Demo →</a>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="pricing-card glass-card reveal delay-3">
+        <div class="pricing-tier">Enterprise</div>
+        <div class="pricing-price">Custom</div>
+        <div class="pricing-desc">For regulated tier-1 brokers with complex multi-jurisdiction requirements.</div>
+        <ul class="pricing-features">
+          <li>Everything in Scale</li>
+          <li>Unlimited active traders</li>
+          <li>Custom data connectors</li>
+          <li>On-premise / private cloud</li>
+          <li>White-label Oracle interface</li>
+          <li>SLA uptime guarantees</li>
+          <li>Dedicated engineering support</li>
+        </ul>
+        <a href="#final-cta" class="btn-ghost" style="width:100%; justify-content:center;">Talk to Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ 10. OBJECTIONS ═══ -->
+<section id="objections">
+  <div class="container" style="width:100%;">
+    <div class="section-header reveal">
+      <div class="eyebrow">Common Questions</div>
+      <h2 class="display-lg">Let's Address<br><span class="gradient-text">Your Concerns</span></h2>
+    </div>
+
+    <div class="objections-grid">
+      <div class="objection-card glass-card reveal delay-1">
+        <div class="objection-q">🔄 "We're already using Salesforce / HubSpot"</div>
+        <p class="objection-a">Most of our brokers were. Callisto doesn't replace your CRM — it intelligence-layers on top of it, pulling data from your existing stack. Typical deployment uses Callisto's API to read your current CRM data with zero migration required.</p>
+      </div>
+      <div class="objection-card glass-card reveal delay-2">
+        <div class="objection-q">🔒 "How do you handle trader data security?"</div>
+        <p class="objection-a">Callisto is SOC 2 Type II certified. All data is encrypted at rest (AES-256) and in transit (TLS 1.3). We operate EU and Asia-Pacific data residency options, with BAAs available for regulated entities.</p>
+      </div>
+      <div class="objection-card glass-card reveal delay-3">
+        <div class="objection-q">⏱️ "Our team doesn't have bandwidth to onboard a new system"</div>
+        <p class="objection-a">We've designed Callisto for this. Your dedicated success manager owns the 14-day onboarding entirely. Your team's job is to show up for four 1-hour sessions. We handle the data connections, configuration, and training.</p>
+      </div>
+      <div class="objection-card glass-card reveal delay-4">
+        <div class="objection-q">📊 "We won't see ROI fast enough"</div>
+        <p class="objection-a">Our average broker sees measurable deposit volume improvement within 21 days of go-live. We publish our case studies openly — you can speak to references before signing. If Callisto doesn't deliver in 90 days, you don't pay.</p>
+      </div>
+      <div class="objection-card glass-card reveal delay-1">
+        <div class="objection-q">🔗 "Will it integrate with MT4/MT5 / our platform?"</div>
+        <p class="objection-a">Yes. Native connectors for MetaTrader 4, MetaTrader 5, cTrader, and 12 other trading platforms. Payment gateway integrations with Nuvei, PayRetailers, Praxis, and more. Full REST API for custom connections.</p>
+      </div>
+      <div class="objection-card glass-card reveal delay-2">
+        <div class="objection-q">🌍 "We operate in multiple jurisdictions — is this built for that?"</div>
+        <p class="objection-a">Callisto was built for multi-entity, multi-jurisdiction brokers from day one. Separate data environments per entity, jurisdiction-specific compliance templates, and consolidated group-level reporting — all in one view.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ 11. FINAL CTA ═══ -->
+<section id="final-cta" style="text-align:center;">
+  <div class="cta-grid-border" aria-hidden="true"></div>
+  <div class="glow-blob" style="width:700px;height:400px;top:10%;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(124,58,237,0.2) 0%,transparent 70%);" aria-hidden="true"></div>
+
+  <div class="container" style="width:100%;">
+    <div class="reveal">
+      <div class="eyebrow" style="justify-content:center;">Ready When You Are</div>
+    </div>
+
+    <h2 class="display-xl reveal delay-1" style="max-width:800px;margin:0 auto 1.5rem;">
+      Stop Leaving Revenue<br>
+      <span class="gradient-text">On The Table</span>
+    </h2>
+
+    <p class="reveal delay-2" style="color:var(--text-secondary);font-size:1.1rem;max-width:520px;margin:0 auto 2.75rem;line-height:1.75;">
+      Every week without Callisto is a week of lapsing traders you didn't recover, deposits you didn't convert, and IBs you didn't equip.
+    </p>
+
+    <div class="hero-ctas reveal delay-3">
+      <a href="mailto:demo@callisto.ai" class="btn-primary" style="font-size:1.05rem;padding:1.1rem 2.5rem;">
+        Request a Demo →
+      </a>
+      <a href="mailto:hello@callisto.ai" class="btn-ghost" style="font-size:1.05rem;padding:1.1rem 2rem;">
+        Talk to Us First
+      </a>
+    </div>
+
+    <p class="reveal delay-4" style="color:var(--text-muted);font-size:0.78rem;margin-top:1.75rem;letter-spacing:0.05em;text-transform:uppercase;">
+      No commitment · 14-day onboarding · 90-day ROI guarantee
+    </p>
+  </div>
+</section>
+
+<!-- ════════════════════════ FOOTER ═══ -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <a href="#hero" class="nav-logo" style="display:block;margin-bottom:0.4rem;">Callisto<span>.</span></a>
+      <div class="footer-copy">© 2026 Callisto. The AI Revenue System for CFD & Forex Brokers.</div>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="#outcomes">Outcomes</a>
+      <a href="#features">Platform</a>
+      <a href="#agents">AI Agents</a>
+      <a href="#pricing">Pricing</a>
+      <a href="mailto:hello@callisto.ai">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- ── Scripts ── -->
+<script src="js/stars.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/main.js" defer></script>
+
+</body>
+</html>
